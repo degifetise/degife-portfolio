@@ -23,6 +23,8 @@ export default function TechStack() {
         "Node.js",
         "Express.js",
         "C# (.NET Core)",
+        "Python",
+        "FastAPI",
         "Entity Framework Core",
         "RESTful APIs",
         "Serverless Functions",
@@ -53,6 +55,7 @@ export default function TechStack() {
         "Vercel & Render",
         "Postman & Axios",
         "npm Package Publishing",
+        "Workflow Automation",
       ],
       color: "theme-amber-border theme-amber",
     },
@@ -76,6 +79,7 @@ export default function TechStack() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: idx * 0.1 }}
+            data-cursor-tilt
             className={`theme-card theme-border rounded-lg border p-5 ${cat.color} transition-colors hover:opacity-90`}
           >
             <h3 className="theme-text theme-border mb-4 border-b pb-2 text-sm font-bold uppercase tracking-wider">

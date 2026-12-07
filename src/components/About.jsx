@@ -11,6 +11,7 @@ export default function About() {
         initial={{ opacity: 0, y: 20 }} // Fixed lowercase 'opacity'
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
+        data-cursor-tilt
         className="theme-card theme-border overflow-hidden rounded-lg border shadow-sm"
       >
         <div className="theme-subtle theme-border theme-body flex items-center justify-between border-b px-4 py-3 text-sm">

@@ -1,0 +1,53 @@
+.site-cursor-root {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  --spotlight-opacity: 0;
+}
+
+.site-content {
+  position: relative;
+  z-index: 1;
+}
+
+.site-cursor-spotlight {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: radial-gradient(
+    620px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--accent-green) 10%, transparent),
+    transparent 72%
+  );
+  opacity: var(--spotlight-opacity);
+  pointer-events: none;
+  transition: opacity 240ms ease;
+}
+
+[data-cursor-tilt] {
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+[data-cursor-tilt]::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  background: radial-gradient(
+    260px circle at var(--card-mx, 50%) var(--card-my, 50%),
+    color-mix(in srgb, var(--accent-green) 12%, transparent),
+    transparent 76%
+  );
+  content: "";
+  opacity: var(--card-highlight-opacity, 0);
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-cursor-spotlight,
+  [data-cursor-tilt]::after {
+    transition: none;
+  }
+}
