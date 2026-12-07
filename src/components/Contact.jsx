@@ -66,6 +66,7 @@ export default function Contact() {
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
+        data-cursor-tilt
         className="theme-card theme-border grid grid-cols-1 items-center gap-8 rounded-lg border p-8 lg:p-10 md:grid-cols-2"
       >
         <div>
@@ -182,6 +183,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={loading}
+                data-cursor-magnetic
                 className="flex w-full items-center justify-center gap-2 rounded-md bg-[#166534] px-4 py-2.5 text-sm font-medium text-white shadow-lg shadow-emerald-900/20 transition-colors hover:bg-[#15803d] disabled:opacity-50"
               >
                 {loading ? (

@@ -81,7 +81,7 @@ export default function Projects() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: idx * 0.1 }}
-            whileHover={{ y: -3 }}
+            data-cursor-tilt
             className="theme-card theme-border flex flex-col justify-between rounded-lg border p-6 transition-colors hover:opacity-90"
           >
             <div>

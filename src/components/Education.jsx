@@ -41,6 +41,7 @@ return (
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ delay: idx * 0.1 }}
+          data-cursor-tilt
           className="theme-card theme-border relative rounded-lg border p-5 transition-colors hover:opacity-90"
         >
           {/* Timeline Node Dot */}
